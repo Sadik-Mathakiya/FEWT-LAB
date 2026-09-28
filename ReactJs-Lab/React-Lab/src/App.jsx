@@ -1,9 +1,16 @@
-import Faculty from "./Lab-24/Faculty";
 
+import Crud from "./Demo/Crud";
+
+
+// export const UserContext=createContext()
 function App() {
+  // const [user , setUser]=useState(null);
   return (
     <>
-  <Faculty/>
+      {/* <UserContext value={{user,setUser}}>
+        {user ? <Home/> : <Login/>}
+      </UserContext> */}
+      <Crud/>
     </>
   )
 }
