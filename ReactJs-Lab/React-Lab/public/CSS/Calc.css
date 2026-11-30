@@ -1,4 +1,39 @@
-input{
-    align-items: center;
+*{
+    justify-self: center;
 }
-    
+.delete{
+    background-color:crimson;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.books{
+   border: 2px solid black; 
+   padding-bottom: 10px;
+   margin-bottom: 20px;
+   text-align: center;
+   height: 100px;
+   width: 400px;
+   align-content: center;
+   justify-self: center;
+
+}
+.logout{
+    margin-left: 230px;
+    background-color: aquamarine;
+}
+.login{
+    background-color: cornflowerblue;
+        border: 2px solid black;
+    border-radius: 10px;
+}
+input{
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.select{
+        border: 2px solid black;
+    border-radius: 10px;
+}
+form{
+      
+}
